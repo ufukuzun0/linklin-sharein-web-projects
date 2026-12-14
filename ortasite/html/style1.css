@@ -1,0 +1,747 @@
+/* ---------------------------------------------------BURASI BÜTÜN SAYFALARDA ORTAK------------------------------------------------ */
+
+
+body{
+    background-color: white;
+    padding:30px;
+}
+
+header{
+    height:150px;
+    background-color: rgb(196, 195, 195);
+    border-radius: 10px;
+
+}
+
+
+/* header kısmını yukarıda bitirdik artık orta kısıma geçiyoruz */
+main{
+    padding:50px;
+}
+#siteismi{
+        float:left;
+        width:5em;
+        color: white;
+        margin-top: 1.2em;
+        margin-left:0.2em;
+
+    }
+    #ilk{
+        float:right;
+        margin:50px;
+    }
+    
+
+
+   
+    #ilk a{
+        border: 2px solid white;
+        padding:5px;
+        text-decoration: none;
+        color:white;
+        display:inline-block;
+        margin-bottom:10px;
+        
+    }
+    #ilk a:hover{
+        background-color: gray;
+    }
+
+/* footer kısmı */
+footer{
+    margin-top: 30em;
+    height:150px;
+    background-color: rgb(196, 195, 195);
+
+    border-radius: 10px;
+}
+
+#footer p{
+    float:left;
+    color: white;
+    font-size: 30px;
+    margin-top:50px;
+    margin-left: 20px;
+
+}
+#footer #linkler{
+     margin: 60px 0px 0px 8em;
+     display: inline-block;
+}
+#footer a{
+    text-decoration: none;
+    color:white;
+    border: 2px solid white;
+    padding:10px;
+    margin:5px;
+    
+   
+}
+#footer a:hover{
+    color:gray;
+    border-color:gray;
+}
+
+
+/* ---------------------------------------------------BURASI BÜTÜN SAYFALARDA ORTAK------------------------------------------------ */
+
+
+
+
+
+
+
+
+
+/* ---------------------------------------------------BURASI LİNK GECME KISMIYLA İLGİLİ------------------------------------------------ */
+#beyazkisim{
+    width:500px;
+    height:600px;
+    background-color: rgb(196, 195, 195);
+    border-radius: 10px;
+    margin-left:27em;
+}
+
+main #beyazkisim #reklam{
+    max-width:400px;
+    max-height:300px;
+    margin-left:100px;
+    margin-top:50px;
+    display: inline-block;
+}
+main #beyazkisim #islem #metin{
+    font-weight: bolder;
+    font-size:20px;
+    margin: 50px 30px 0px 50px;
+    display:inline-block;
+
+
+}
+main #beyazkisim #islem #butonum{
+    border: 2px solid gray;
+    border-radius: 20px;
+    display:inline-block;
+    margin:30px 0px 0px 150px;
+    width:200px;
+    height:50px;
+    font-size:20px;
+}
+main #beyazkisim #islem #butonum:hover{
+    border: 5px solid rgb(0, 0, 0);
+    background-color: gray;
+}
+main #reklamalt{
+    display: block;
+    max-width:400px;
+    max-height:300px;
+    margin-left:530px;
+    margin-top:50px;
+}
+/* ---------------------------------------------------BURASI LİNK GECME KISMIYLA İLGİLİ------------------------------------------------ */
+
+
+
+
+
+
+
+/* ---------------------------------------------------BURASI 320-375------------------------------------------------ */
+
+
+@media (min-width:320px) and (max-width:375px){
+    *{
+        margin:0;
+        padding: 0;
+    
+
+    }
+    
+
+    /* -----------BURASI HEADER İÇİN------- */
+    body{
+        
+        padding:2em;
+        
+    }
+    header{
+        padding:0;
+        margin:0;
+        max-height:8em;
+        max-width: 28em;
+        width:19em;
+        height:8em;
+    }
+
+    #siteismi{
+        float:left;
+        width:2em;
+        color: white;
+        margin-top: 1.2em;
+        margin-left:0.2em;
+
+    }
+
+    
+
+    #ilk a{
+        border: 2px solid white;
+        padding:5px;
+        text-decoration: none;
+        color:white;
+        font-size:10px;
+
+    }
+    #ilk a:hover{
+        background-color: gray;
+    }
+
+    
+    
+    /* -----------BURASI HEADER İÇİN------- */
+
+
+    /* -----------BURASI MAİN İÇİN------- */
+
+    
+    main{
+        padding:0;
+    }
+
+
+    /* -----------BURASI footer İÇİN------- */
+    
+    footer{
+        padding:unset;
+        max-height:8em;
+        max-width: 22em;
+        width:19em;
+        height:8em;
+        
+    }
+    #footer p{
+        display: inline-block;
+        margin-top:1em;
+        float: none;
+        font-size:1em;
+    }
+    #footer #linkler{
+        margin:0;
+        margin-top:40px;
+        margin-left:5px;
+        font-size: 12px;
+    }
+    #footer a{
+        margin:0;
+    }
+
+    /* ---------------------------------------------------BURASI LİNK GECME KISMIYLA İLGİLİ------------------------------------------------ */
+#beyazkisim{
+    margin: 0;
+    max-width:300px;
+    height:500px;
+    background-color: rgb(196, 195, 195);
+    border-radius: 10px;
+    margin-top: 2em;
+}
+
+main #beyazkisim #reklam{ 
+    margin-left:8px;
+    margin-top:20px;
+    display: inline-block;
+}
+main #beyazkisim #reklam iframe{
+    width:280px;
+}
+main #beyazkisim #islem #metin{
+    font-weight: bolder;
+    font-size:20px;
+    margin: 60px 30px 0px 20px;
+    display:inline-block;
+
+
+}
+main #beyazkisim #islem #butonum{
+    border: 2px solid gray;
+    border-radius: 20px;
+    display:inline-block;
+    margin:30px 0px 0px 100px;
+    width:120px;
+    height:50px;
+    font-size:20px;
+}
+main #beyazkisim #islem #butonum:hover{
+    border: 5px solid rgb(0, 0, 0);
+    background-color: gray;
+}
+main #reklamalt{
+    max-width:500px;
+    max-height:500px;
+    margin-left:10px;
+    margin-top:50px;
+    display: inline-block;
+}
+/* ---------------------------------------------------BURASI LİNK GECME KISMIYLA İLGİLİ------------------------------------------------ */
+
+
+
+
+
+
+}
+
+
+
+/* ---------------------------------------------------BURASI 320-375------------------------------------------------ */
+
+
+
+
+
+
+
+
+
+@media (min-width:375px) and (max-width:414px){
+    *{
+        margin:0;
+        padding: 0;
+    
+
+    }
+    
+
+    /* -----------BURASI HEADER İÇİN------- */
+    body{
+        
+        padding:2em;
+        
+    }
+    header{
+        padding:0;
+        margin:0;
+        max-height:8em;
+        max-width: 410px;
+        width:350px;
+        height:8em;
+    }
+
+    #siteismi{
+        float:left;
+        width:4em;
+        color: white;
+        margin-top: 1.2em;
+        margin-left:0.2em;
+        font-size: 30px;
+
+    }
+
+    #ilk a{
+        border: 2px solid white;
+        padding:5px;
+        text-decoration: none;
+        color:white;
+        font-size:10px;
+
+    }
+    #ilk a:hover{
+        background-color: gray;
+    }
+
+    
+    
+    /* -----------BURASI HEADER İÇİN------- */
+
+
+    /* -----------BURASI MAİN İÇİN------- */
+
+    
+    main{
+        padding:0;
+    }
+
+
+    /* -----------BURASI footer İÇİN------- */
+    
+    footer{
+        padding:unset;
+        max-height:8em;
+        max-width: 414px;
+        width:350px;
+       
+        height:8em;
+        
+    }
+    #footer p{
+        display: inline-block;
+        margin-top:1em;
+        margin-left:5em;
+        float: none;
+        font-size:1em;
+    }
+    #footer #linkler{
+        margin:0;
+        margin-top:40px;
+        margin-left:4em;
+        font-size: 10px;
+    }
+    #footer a{
+        margin:0;
+    }
+
+    /* ---------------------------------------------------BURASI LİNK GECME KISMIYLA İLGİLİ------------------------------------------------ */
+#beyazkisim{
+    margin: 0;
+    max-width:414px;
+    width:350px;
+    height:500px;
+    background-color: rgb(196, 195, 195);
+    border-radius: 10px;
+    margin-top: 2em;
+}
+
+main #beyazkisim #reklam{
+    max-width:150px;
+    max-height:200px;
+    margin-left:20px;
+    margin-top:30px;
+    display: inline-block;
+}
+main #beyazkisim #islem #metin{
+    font-weight: bolder;
+    font-size:20px;
+    margin: 60px 30px 0px 50px;
+    display:inline-block;
+
+
+}
+main #beyazkisim #islem #butonum{
+    border: 2px solid gray;
+    border-radius: 20px;
+    display:inline-block;
+    margin:30px 0px 0px 120px;
+    width:120px;
+    height:50px;
+    font-size:20px;
+}
+main #beyazkisim #islem #butonum:hover{
+    border: 5px solid rgb(0, 0, 0);
+    background-color: gray;
+}
+main #reklamalt{
+    max-width:500px;
+    max-height:500px;
+    margin-left:10px;
+    margin-top:50px;
+    display: inline-block;
+}
+/* ---------------------------------------------------BURASI LİNK GECME KISMIYLA İLGİLİ------------------------------------------------ */
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ---------------------------------------------------BURASI 414-480------------------------------------------------ */
+
+@media (min-width:414px) and (max-width:900px){
+    *{
+        margin:0;
+        padding: 0;
+    
+
+    }
+    
+
+    /* -----------BURASI HEADER İÇİN------- */
+    body{
+        
+        padding:2em;
+        
+    }
+    header{
+        padding:0;
+        margin:0;
+        max-height:8em;
+        max-width: 480px;
+        width: 380px;
+        height:8em;
+    }
+
+    #siteismi{
+        float:left;
+        width:5em;
+        color: white;
+        margin-top: 1.2em;
+        margin-left:0.2em;
+
+    }
+    #ilk a{
+        border: 2px solid white;
+        padding:5px;
+        text-decoration: none;
+        color:white;
+        font-size:10px;
+
+    }
+    #ilk a:hover{
+        background-color: gray;
+    }
+
+    
+    
+    /* -----------BURASI HEADER İÇİN------- */
+
+
+    /* -----------BURASI MAİN İÇİN------- */
+
+    
+    main{
+        padding:0;
+    }
+
+
+    /* -----------BURASI footer İÇİN------- */
+    
+    footer{
+        padding:unset;
+        max-height:8em;
+        max-width: 480px;
+       
+        height:8em;
+        
+    }
+    #footer p{
+        display: inline-block;
+        margin-top:1em;
+        margin-left:5em;
+        float: none;
+        font-size:1em;
+    }
+    #footer #linkler{
+        margin:0;
+        margin-top:40px;
+        margin-left:4em;
+        font-size: 10px;
+    }
+    #footer a{
+        margin:0;
+    }
+
+    /* ---------------------------------------------------BURASI LİNK GECME KISMIYLA İLGİLİ------------------------------------------------ */
+#beyazkisim{
+    margin: 0;
+    max-width:600px;
+    width:370px;
+    height:500px;
+    background-color: rgb(196, 195, 195);
+    border-radius: 10px;
+    margin-top: 2em;
+}
+
+main #beyazkisim #reklam{
+    max-width:150px;
+    max-height:200px;
+    margin-left:20px;
+    margin-top:30px;
+    display: inline-block;
+}
+main #beyazkisim #islem #metin{
+    font-weight: bolder;
+    font-size:20px;
+    margin: 60px 30px 0px 50px;
+    display:inline-block;
+
+
+}
+main #beyazkisim #islem #butonum{
+    border: 2px solid gray;
+    border-radius: 20px;
+    display:inline-block;
+    margin:30px 0px 0px 120px;
+    width:120px;
+    height:50px;
+    font-size:20px;
+}
+main #beyazkisim #islem #butonum:hover{
+    border: 5px solid rgb(0, 0, 0);
+    background-color: gray;
+}
+main #reklamalt{
+    max-width:500px;
+    max-height:500px;
+    margin-left:10px;
+    margin-top:50px;
+    display: inline-block;
+}
+/* ---------------------------------------------------BURASI LİNK GECME KISMIYLA İLGİLİ------------------------------------------------ */
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (min-width:1024px) and (max-width:1280px){
+    body{
+    background-color: white;
+    padding:30px;
+}
+
+header{
+    height:150px;
+    background-color: rgb(196, 195, 195);
+    border-radius: 10px;
+
+}
+#siteismi{
+        float:left;
+        width:5em;
+        color: white;
+        margin-top: 1.2em;
+        margin-left:0.2em;
+        
+
+    }
+    
+    
+    #ilk a{
+        border: 2px solid white;
+        padding:5px;
+        text-decoration: none;
+        color:white;
+
+    }
+    #ilk a:hover{
+        background-color: gray;
+    }
+
+
+/* header kısmını yukarıda bitirdik artık orta kısıma geçiyoruz */
+main{
+    padding:50px;
+}
+
+/* footer kısmı */
+footer{
+    margin-top: 30em;
+    height:150px;
+    background-color: rgb(196, 195, 195);
+    border-radius: 10px;
+}
+
+#footer p{
+    float:left;
+    color: white;
+    font-size: 30px;
+    margin-top:50px;
+    margin-left: 20px;
+
+}
+#footer #linkler{
+     margin: 55px 0px 0px 5em;
+     display: inline-block;
+}
+#footer a{
+    text-decoration: none;
+    color:white;
+    border: 2px solid white;
+    padding:10px;
+    margin:5px;
+    
+   
+}
+#footer a:hover{
+    color:gray;
+    border-color:gray;
+}
+
+
+/* ---------------------------------------------------BURASI BÜTÜN SAYFALARDA ORTAK------------------------------------------------ */
+
+
+
+
+
+
+
+
+
+/* ---------------------------------------------------BURASI LİNK GECME KISMIYLA İLGİLİ------------------------------------------------ */
+#beyazkisim{
+    width:500px;
+    height:600px;
+    background-color: rgb(196, 195, 195);
+    border-radius: 10px;
+    margin-left:20em;
+}
+
+main #beyazkisim #reklam{
+    max-width:400px;
+    max-height:300px;
+    margin-left:100px;
+    margin-top:50px;
+    display: inline-block;
+}
+main #beyazkisim #islem #metin{
+    font-weight: bolder;
+    font-size:20px;
+    margin: 50px 30px 0px 50px;
+    display:inline-block;
+
+
+}
+main #beyazkisim #islem #butonum{
+    border: 2px solid gray;
+    border-radius: 20px;
+    display:inline-block;
+    margin:30px 0px 0px 150px;
+    width:200px;
+    height:50px;
+    font-size:20px;
+}
+main #beyazkisim #islem #butonum:hover{
+    border: 5px solid rgb(0, 0, 0);
+    background-color: gray;
+}
+main #reklamalt{
+    display: block;
+    max-width:400px;
+    max-height:300px;
+    margin-left:530px;
+    margin-top:50px;
+}
+
+}

@@ -1,0 +1,32 @@
+﻿# Gizli ayarlar ve yerel dosyalar
+.env
+.env.*
+!.env.example
+
+# Veritabanı yedekleri ve çalışma dosyaları
+**/database/
+**/mysql/
+**/performance_schema/
+**/#innodb_redo/
+**/#innodb_temp/
+*.sql
+*.sql.gz
+*.ibd
+*.sdi
+
+# Kullanıcı yüklemeleri ve büyük medya dosyaları
+sharein/html/uploads/
+*.mp4
+*.m4v
+*.mov
+*.ts
+
+# Yerel / geçici dosyalar
+x/
+.DS_Store
+Thumbs.db
+
+# Sunucudan kalan kabuk ayarı
+.bashrc
+**/.bashrc
+

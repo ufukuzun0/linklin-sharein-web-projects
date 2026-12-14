@@ -1,0 +1,256 @@
+
+
+
+/* ---------------------------------------------------BURASI GO SİTESİ------------------------------------------------ */
+
+
+/* ---------------------------------------------------BURASI BÜTÜN SAYFALARDA ORTAK------------------------------------------------ */
+
+
+table{
+    width:100%;
+    height:auto
+
+}
+tr{
+    width:100%;
+    height:auto
+
+}
+td{
+    display: inline-block;
+    margin-bottom:10px;
+    width:100%;
+}
+#tdheader{
+        background-color: rgb(196, 195, 195);
+        height:8em;
+
+}
+#tdfooter{
+        background-color: rgb(196, 195, 195);
+        height:8em;
+
+}
+
+#tdfooter a{
+        border: 2px solid white;
+        padding:5px;
+        text-decoration: none;
+        color:white;
+        display:inline-block;
+        margin-bottom:10px;
+
+    }
+#tdfooter a:hover{
+        background-color: gray;
+    }
+
+#tdfooter #linkler{
+    float:right;
+    margin:2em 20em 0 0;
+    font-size:1.5em;
+}
+#siteismi{
+        float:left;
+        width:5em;
+        color: white;
+        margin-top: 1.2em;
+        margin-left:0.2em;
+
+    }
+#ilk{
+        float:right;
+        margin:50px;
+    }
+    
+#ilk a{
+        border: 2px solid white;
+        padding:5px;
+        text-decoration: none;
+        color:white;
+        display:inline-block;
+        margin-bottom:10px;
+
+    }
+#ilk a:hover{
+        background-color: gray;
+    }
+
+
+
+/* ---------------------------------------------------BURASI BÜTÜN SAYFALARDA ORTAK------------------------------------------------ */
+
+
+
+
+
+
+
+
+
+/* ---------------------------------------------------BURASI LİNK GECME KISMIYLA İLGİLİ------------------------------------------------ */
+#beyazkisim{
+    width:500px;
+    height:600px;
+    background-color: rgb(196, 195, 195);
+    border-radius: 10px;
+    float:right;
+    margin-right:30em;
+}
+
+#reklam{
+    max-width:400px;
+    max-height:300px;
+    background-color: black;
+    margin-left:100px;
+    margin-top:50px;
+    display: inline-block;
+}
+#tdmain #metin{
+    font-weight: bolder;
+    font-size:20px;
+    margin: 50px 30px 0px 50px;
+    display:inline-block;
+
+
+}
+#tdmain #butonum{
+    border: 2px solid gray;
+    border-radius: 20px;
+    display:inline-block;
+    margin:30px 0px 0px 150px;
+    width:200px;
+    height:80px;
+    font-size:15px;
+    color:Black;
+    padding:5px;
+}
+#tdmain #butonum:hover{
+    border: 5px solid rgb(0, 0, 0);
+    background-color: gray;
+}
+
+#reklamalt{
+    width:300px;
+    height:300px;
+    float:right;
+    margin-right:38em;
+    margin-bottom:15em;
+    
+    
+}
+
+
+
+
+
+
+/* şimdi burasıda ikince sayfa için ekstra eklediğim stylelardan yani sayac vb */
+#islem{
+    width:5em;
+}
+
+#sayac{
+    border: 2px solid white;
+    background-color: gray;
+    padding:30px;
+    border-radius: 100%;
+    margin:1em 0px 0px 3.9em;
+    display : inline-block;
+    font-size: 50px;
+    font-weight: bolder;
+    width:50px;
+    color:white;
+    text-align: center;
+    
+    
+}
+/* ---------------------------------------------------BURASI GO SİTESİ------------------------------------------------ */
+
+
+
+
+
+
+
+
+/* ---------------------------------------------------BURASI 320-375------------------------------------------------ */
+
+@media (min-width:320px) and (max-width:414px){
+body{
+    padding:20px;
+}
+td{
+        width:22em;
+    }
+#tdheader #siteismi{
+        font-size: 2em;
+        margin-top:1em;
+    }
+#tdheader a{
+        margin:0;
+        font-size: 15px;
+        margin-bottom:10px;
+    
+}
+#ilk{
+    margin:0px;
+    margin-top:1.5em;
+}
+    
+#beyazkisim{
+    margin-right:0em;
+    width:22em;
+    height:35em;
+ }
+ #reklam{
+    margin-left:25px;
+ }
+ #sayac{
+    margin-left:4em;
+    font-size:2em;
+    width:1em;
+ }
+ #tdmain #butonum{
+    font-size:1em;
+    width:9em;
+    height:4em;
+    margin-left:6em;
+        padding:5px;
+
+ }
+#reklamalt{
+    float:unset;
+}
+#tdfooter #linkler{
+    margin:1em 3em 0 0;
+}
+#tdfooter #linkler a{
+    font-size:0.5em;
+}
+}
+@media (min-width:414px) and (max-width:600px){
+ #beyazkisim{
+    margin-right:1em;
+ }
+ #reklamalt{
+    margin-right:8em;
+ }
+
+ #tdfooter #linkler{
+    margin:1.5em 2em 0 0;
+ }
+}
+@media (min-width:600px) and (max-width:900px){
+ #beyazkisim{
+    margin-right:10em;
+ }
+ #reklamalt{
+    margin-right:15em;
+ }
+
+ #tdfooter #linkler{
+    margin:1.5em 2em 0 0;
+ }
+}

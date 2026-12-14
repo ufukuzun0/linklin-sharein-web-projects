@@ -1,0 +1,13 @@
+# Rewrite motorunu aç
+RewriteEngine On
+
+# phpMyAdmin için yönlendirme yapma
+RewriteCond %{REQUEST_URI} ^/phpmyadmin/ [NC]
+RewriteRule ^ - [L]
+
+# Dosya sisteminde gerçekten varsa (örneğin .mp4, .css), yönlendirme yapma
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule \.(css|js|png|jpg|jpeg|gif|ico|woff|woff2|ttf|mp4|svg)$ - [L]
+
+# Geri kalan her şeyi index.php?page=... olarak yönlendir
+RewriteRule ^(.+)$ index.php?page=$1 [QSA,L]
